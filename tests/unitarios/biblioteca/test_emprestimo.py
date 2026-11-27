@@ -10,3 +10,14 @@
 #          (Fase Novo Green) e refatore com dicionario (Fase Novo Refactor).
 # ==============================================================================
 from app.biblioteca.emprestimo import calcular_multa_atraso
+
+def test_prazo_zero_negativo():
+    assert calcular_multa_atraso(0) == 0.0
+    assert calcular_multa_atraso(-1) == 0.0
+
+def test_limites_atraso_inicial():
+    assert calcular_multa_atraso(1) == 1.50
+    assert calcular_multa_atraso(7) == 10.50
+
+def test_atraso_acima_uma_semana():
+    assert calcular_multa_atraso(8) == 29.0
