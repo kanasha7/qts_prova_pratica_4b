@@ -21,3 +21,18 @@ def test_limites_atraso_inicial():
 
 def test_atraso_acima_uma_semana():
     assert calcular_multa_atraso(8) == 29.0
+
+
+#Segundo ciclo
+
+
+def test_desconto_professor():
+    assert calcular_multa_atraso(3, " PROFESSor ") == 3.0
+
+def test_desconto_funcionario():
+    assert calcular_multa_atraso(10, "funcionario") == 28.0
+
+def test_teto_maximo():
+    assert calcular_multa_atraso(25, "aluno") == 60.0
+
+
