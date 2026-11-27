@@ -9,4 +9,4 @@
 #          teto maximo de 60.0 reais (Fase Novo Red), implemente a regra
 #          (Fase Novo Green) e refatore com dicionario (Fase Novo Refactor).
 # ==============================================================================
-
+from app.biblioteca.emprestimo import calcular_multa_atraso
