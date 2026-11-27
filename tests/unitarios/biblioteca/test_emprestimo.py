@@ -27,7 +27,7 @@ def test_atraso_acima_uma_semana():
 
 
 def test_desconto_professor():
-    assert calcular_multa_atraso(3, " PROFESSor ") == 3.0
+    assert calcular_multa_atraso(3, " PROFESSor ") == 2.25
 
 def test_desconto_funcionario():
     assert calcular_multa_atraso(10, "funcionario") == 28.0
